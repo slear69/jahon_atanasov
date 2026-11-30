@@ -5,7 +5,11 @@ a = Analysis(
     ['setup_launcher.py'],
     pathex=[],
     binaries=[],
-    datas=[('programing.ps1', '.'), ('gaiming.ps1', '.')],
+    datas=[
+        ('programing.ps1', '.'),
+        ('gaiming.ps1', '.'),
+        ('custom_template.ps1', '.'),
+    ],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
